@@ -1,0 +1,38 @@
+:root {
+  /* surfaces */
+  --bg: #070a18;
+  --bg-2: #0c1228;
+
+  /* brand */
+  --c-cyan: #22d3ee;
+  --c-violet: #8b8cf8;
+  --c-fuchsia: #d879f9;
+  --c-lime: #a3e635;
+  --c-amber: #fbbf24;
+  --c-pink: #fb7185;
+
+  --grad-brand: linear-gradient(115deg, #22d3ee, #8b8cf8 55%, #d879f9);
+
+  /* text */
+  --t-hi: #f1f4ff;
+  --t-mid: rgba(224, 231, 255, 0.7);
+  --t-low: rgba(196, 206, 240, 0.45);
+
+  /* surfaces */
+  --card: rgba(255, 255, 255, 0.045);
+  --card-2: rgba(255, 255, 255, 0.07);
+  --line: rgba(255, 255, 255, 0.11);
+
+  /* radii */
+  --r-sm: 12px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-pill: 999px;
+
+  /* shadows */
+  --sh: 0 14px 40px -18px rgba(0, 0, 0, 0.8);
+
+  /* layout */
+  --shell: 1120px;
+  --nav-h: 68px;
+}
